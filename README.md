@@ -1,6 +1,3 @@
-[![Build Status](https://scrutinizer-ci.com/g/Ysurac/FlightAirMap/badges/build.png?b=master)](https://scrutinizer-ci.com/g/Ysurac/FlightAirMap/build-status/master)
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/dd8cce1cf0d74442a8cba7d003240b24)](https://www.codacy.com/app/Ysurac/FlightAirMap?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=Ysurac/FlightAirMap&amp;utm_campaign=Badge_Grade)
-
 # [FlightAirMap](https://github.com/jg3hlx/FlightAirMap)
 
 This FlightAirMap supports maps, satellite, AIS, ADS-B, and APRS.
@@ -23,19 +20,16 @@ For vessels, AIS is a supported source, so ships can be displayed on both 2D and
 
 For trackers, APRS is a supported source, so cars, trucks, mobile phones,... can be displayed on both 2D and 3D map, statistics are generated,...
 
-## Official Website
-[https://www.flightairmap.com/](https://www.flightairmap.com/)
-
 ## Documentation
 
-A wiki is available here: https://github.com/Ysurac/FlightAirMap/wiki
+A wiki is available here: https://github.com/jg3hlx/FlightAirMap/wiki
 
 ## System Requirements
 
 To install the web app, you need to have meet the following requirements:
 
-* PHP version 5.4 or greater (>= 5.5.1 recommanded)
-* MySQL version 5.6.1 or greater, MariaDB or PostgreSQL with PostGIS
+* PHP version 8.4 or greater (8.4.29 or greater is recommended)
+* MariaDB version 11.8.9 or greater OR PostgreSQL with PostGIS
 * An HTTP Server such as:
 	* Apache 2.0+
 	* Nginx (include install/flightairmap-nginx-conf.include in server part of the config)
@@ -53,11 +47,11 @@ The follwing is a list of PHP extensions that must be installed on your server i
 * SimpleXML [http://php.net/simplexml](http://php.net/simplexml)
 
 ## Install ##
-Check https://github.com/Ysurac/FlightAirMap/wiki/Installation for detailed installation instruction.
+Check https://github.com/jg3hlx/FlightAirMap/wiki/Installation for detailed installation instruction.
 
 ### Web install/Update ###
 
-git clone --recursive https://github.com/Ysurac/FlightAirMap or get latest release https://github.com/Ysurac/FlightAirMap/releases
+git clone --recursive https://github.com/jg3hlx/FlightAirMap
 
 Use install/index.php
 
@@ -86,7 +80,7 @@ Use install/index.php
 * You need to copy the file **install/VAM/VAM-json.php** in your VAM directory, and use it as source 
 
 ### AIS NMEA (real ships)
-* You can use AISHub [http://www.aishub.net](http://www.aishub.net) feed, or rtl_ais [https://github.com/dgiardini/rtl-ais](https://github.com/dgiardini/rtl-ais) as TCP listener.
+* You can use AISHub [http://www.aishub.net](http://www.aishub.net) feed, or rtl_ais [https://github.com/jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) as TCP listener.
 
 
 ## License
@@ -98,6 +92,6 @@ Some work can be used under other licenses, check file CREDITS
 
 ## Contribution
 
-When submitting a pull request for the first time, you will need to agree to the contributor license agreement (for [individuals](https://github.com/Ysurac/FlightAirMap/blob/master/CLA-individual.md) or [entities](https://github.com/Ysurac/FlightAirMap/blob/master/CLA-entity.md)). To do this, in the pull request please create a file with a name like `/contributors/{github_username}.md`, and in the content of that file indicate your agreement. An example of what that file should contain can be seen in [example agreement file](https://github.com/Ysurac/FlightAirMap/blob/master/contributors/example.md).
+When submitting a pull request for the first time, you will need to agree to the contributor license agreement (for [individuals](https://github.com/jg3hlx/FlightAirMap/blob/master/CLA-individual.md) or [entities](https://github.com/jg3hlx/FlightAirMap/blob/master/CLA-entity.md)). To do this, in the pull request please create a file with a name like `/contributors/{github_username}.md`, and in the content of that file indicate your agreement. An example of what that file should contain can be seen in [example agreement file](https://github.com/jg3hlx/FlightAirMap/blob/master/contributors/example.md).
 
 (This method of CLA "signing" is borrowed from [Medium's open source project](https://github.com/medium/opensource).)
